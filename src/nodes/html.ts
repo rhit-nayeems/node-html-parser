@@ -1164,8 +1164,6 @@ const kElementsClosedByOpening = {
 	LI: { li: true, LI: true },
 	p: kClosesParagraph,
 	P: kClosesParagraph,
-	b: { div: true, DIV: true },
-	B: { div: true, DIV: true },
 	// A new row or section also ends any open cell in the preceding row.
 	td: { td: true, th: true, tr: true, tbody: true, tfoot: true, TD: true, TH: true, TR: true, TBODY: true, TFOOT: true },
 	TD: { td: true, th: true, tr: true, tbody: true, tfoot: true, TD: true, TH: true, TR: true, TBODY: true, TFOOT: true },
